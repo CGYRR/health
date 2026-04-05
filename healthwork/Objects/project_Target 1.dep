@@ -1,0 +1,50 @@
+Dependencies for Project 'project', Target 'Target 1': (DO NOT MODIFY !)
+F (.\Start\core_cm3.c)(0x4C0C587E)(--c99 -c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I .\Start -I .\HARDWARE\BSP -I .\HARDWARE\DHT11 -I .\HARDWARE\OLED -I .\HARDWARE\RTC-I.\RTE\_Target_1-IE:\keil\Keil\STM32F1xx_DFP\2.3.0\Device\Include-IE:\keil\ARM\CMSIS\Include-D__UVISION_VERSION="528" -DSTM32F10X_MD-o .\objects\core_cm3.o --omf_browse .\objects\core_cm3.crf --depend .\objects\core_cm3.d)
+I (E:\keil\ARM\ARMCC\include\stdint.h)(0x5CEB79E2)
+F (.\Start\core_cm3.h)(0x4D523B58)()
+F (.\Start\startup_stm32f10x_md.s)(0x4D783CD2)(--cpu Cortex-M3 -g --apcs=interwork -I.\RTE\_Target_1-IE:\keil\Keil\STM32F1xx_DFP\2.3.0\Device\Include-IE:\keil\ARM\CMSIS\Include--pd "__UVISION_VERSION SETA 528" --pd "STM32F10X_MD SETA 1"--list .\listings\startup_stm32f10x_md.lst --xref -o .\objects\startup_stm32f10x_md.o --depend .\objects\startup_stm32f10x_md.d)
+F (.\Start\stm32f10x.h)(0x4D783CB4)()
+F (.\Start\system_stm32f10x.c)(0x4D783CB0)(--c99 -c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I .\Start -I .\HARDWARE\BSP -I .\HARDWARE\DHT11 -I .\HARDWARE\OLED -I .\HARDWARE\RTC-I.\RTE\_Target_1-IE:\keil\Keil\STM32F1xx_DFP\2.3.0\Device\Include-IE:\keil\ARM\CMSIS\Include-D__UVISION_VERSION="528" -DSTM32F10X_MD-o .\objects\system_stm32f10x.o --omf_browse .\objects\system_stm32f10x.crf --depend .\objects\system_stm32f10x.d)
+I (Start\stm32f10x.h)(0x4D783CB4)
+I (Start\core_cm3.h)(0x4D523B58)
+I (E:\keil\ARM\ARMCC\include\stdint.h)(0x5CEB79E2)
+I (Start\system_stm32f10x.h)(0x4D783CAA)
+F (.\Start\system_stm32f10x.h)(0x4D783CAA)()
+F (.\User\main.c)(0x69D20225)(--c99 -c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I .\Start -I .\HARDWARE\BSP -I .\HARDWARE\DHT11 -I .\HARDWARE\OLED -I .\HARDWARE\RTC-I.\RTE\_Target_1-IE:\keil\Keil\STM32F1xx_DFP\2.3.0\Device\Include-IE:\keil\ARM\CMSIS\Include-D__UVISION_VERSION="528" -DSTM32F10X_MD-o .\objects\main.o --omf_browse .\objects\main.crf --depend .\objects\main.d)
+I (User\../HARDWARE/BSP/bsp.h)(0x69D20235)
+I (User\../HARDWARE/BSP/../../Start/stm32f10x.h)(0x4D783CB4)
+I (User\../HARDWARE/BSP/../../Start/core_cm3.h)(0x4D523B58)
+I (E:\keil\ARM\ARMCC\include\stdint.h)(0x5CEB79E2)
+I (User\../HARDWARE/BSP/../../Start/system_stm32f10x.h)(0x4D783CAA)
+I (User\../HARDWARE/DHT11/dht11.h)(0x69D20225)
+I (User\../HARDWARE/OLED/oled.h)(0x69D20225)
+I (User\../HARDWARE/RTC/rtc.h)(0x69D20225)
+F (.\HARDWARE\BSP\bsp.c)(0x69D20225)(--c99 -c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I .\Start -I .\HARDWARE\BSP -I .\HARDWARE\DHT11 -I .\HARDWARE\OLED -I .\HARDWARE\RTC-I.\RTE\_Target_1-IE:\keil\Keil\STM32F1xx_DFP\2.3.0\Device\Include-IE:\keil\ARM\CMSIS\Include-D__UVISION_VERSION="528" -DSTM32F10X_MD-o .\objects\bsp.o --omf_browse .\objects\bsp.crf --depend .\objects\bsp.d)
+I (HARDWARE\BSP\bsp.h)(0x69D20235)
+I (HARDWARE\BSP\../../Start/stm32f10x.h)(0x4D783CB4)
+I (HARDWARE\BSP\../../Start/core_cm3.h)(0x4D523B58)
+I (E:\keil\ARM\ARMCC\include\stdint.h)(0x5CEB79E2)
+I (HARDWARE\BSP\../../Start/system_stm32f10x.h)(0x4D783CAA)
+F (.\HARDWARE\BSP\bsp.h)(0x69D20235)()
+F (.\HARDWARE\DHT11\dht11.c)(0x69D20225)(--c99 -c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I .\Start -I .\HARDWARE\BSP -I .\HARDWARE\DHT11 -I .\HARDWARE\OLED -I .\HARDWARE\RTC-I.\RTE\_Target_1-IE:\keil\Keil\STM32F1xx_DFP\2.3.0\Device\Include-IE:\keil\ARM\CMSIS\Include-D__UVISION_VERSION="528" -DSTM32F10X_MD-o .\objects\dht11.o --omf_browse .\objects\dht11.crf --depend .\objects\dht11.d)
+I (HARDWARE\DHT11\dht11.h)(0x69D20225)
+I (E:\keil\ARM\ARMCC\include\stdint.h)(0x5CEB79E2)
+I (HARDWARE\DHT11\../BSP/bsp.h)(0x69D20235)
+I (HARDWARE\DHT11\../BSP/../../Start/stm32f10x.h)(0x4D783CB4)
+I (HARDWARE\DHT11\../BSP/../../Start/core_cm3.h)(0x4D523B58)
+I (HARDWARE\DHT11\../BSP/../../Start/system_stm32f10x.h)(0x4D783CAA)
+F (.\HARDWARE\DHT11\dht11.h)(0x69D20225)()
+F (.\HARDWARE\OLED\oled.c)(0x69D20225)(--c99 -c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I .\Start -I .\HARDWARE\BSP -I .\HARDWARE\DHT11 -I .\HARDWARE\OLED -I .\HARDWARE\RTC-I.\RTE\_Target_1-IE:\keil\Keil\STM32F1xx_DFP\2.3.0\Device\Include-IE:\keil\ARM\CMSIS\Include-D__UVISION_VERSION="528" -DSTM32F10X_MD-o .\objects\oled.o --omf_browse .\objects\oled.crf --depend .\objects\oled.d)
+I (HARDWARE\OLED\oled.h)(0x69D20225)
+I (E:\keil\ARM\ARMCC\include\stdint.h)(0x5CEB79E2)
+I (HARDWARE\OLED\oledfont.h)(0x69D20225)
+I (HARDWARE\OLED\../BSP/bsp.h)(0x69D20235)
+I (HARDWARE\OLED\../BSP/../../Start/stm32f10x.h)(0x4D783CB4)
+I (HARDWARE\OLED\../BSP/../../Start/core_cm3.h)(0x4D523B58)
+I (HARDWARE\OLED\../BSP/../../Start/system_stm32f10x.h)(0x4D783CAA)
+F (.\HARDWARE\OLED\oled.h)(0x69D20225)()
+F (.\HARDWARE\OLED\oledfont.h)(0x69D20225)()
+F (.\HARDWARE\RTC\rtc.c)(0x69D20225)(--c99 -c --cpu Cortex-M3 -g -O0 --apcs=interwork --split_sections -I .\Start -I .\HARDWARE\BSP -I .\HARDWARE\DHT11 -I .\HARDWARE\OLED -I .\HARDWARE\RTC-I.\RTE\_Target_1-IE:\keil\Keil\STM32F1xx_DFP\2.3.0\Device\Include-IE:\keil\ARM\CMSIS\Include-D__UVISION_VERSION="528" -DSTM32F10X_MD-o .\objects\rtc.o --omf_browse .\objects\rtc.crf --depend .\objects\rtc.d)
+I (HARDWARE\RTC\rtc.h)(0x69D20225)
+I (E:\keil\ARM\ARMCC\include\stdint.h)(0x5CEB79E2)
+F (.\HARDWARE\RTC\rtc.h)(0x69D20225)()

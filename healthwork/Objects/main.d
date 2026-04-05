@@ -1,0 +1,9 @@
+.\objects\main.o: User\main.c
+.\objects\main.o: User\../HARDWARE/BSP/bsp.h
+.\objects\main.o: User\../HARDWARE/BSP/../../Start/stm32f10x.h
+.\objects\main.o: User\../HARDWARE/BSP/../../Start/core_cm3.h
+.\objects\main.o: E:\keil\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\main.o: User\../HARDWARE/BSP/../../Start/system_stm32f10x.h
+.\objects\main.o: User\../HARDWARE/DHT11/dht11.h
+.\objects\main.o: User\../HARDWARE/OLED/oled.h
+.\objects\main.o: User\../HARDWARE/RTC/rtc.h
